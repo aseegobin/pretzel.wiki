@@ -3,8 +3,9 @@
  AREA = 321 cells (321 luts, 241 regs) (estimated by logic-synthesis)
  OPTIMALITY
 
-              ..............latency...............
-              =<  8cyc   9cyc  10cyc   11cyc   12cyc
- optimality   =   542    515    490     466     443
- latency                 = 9
- optimality with latency = 515
+|   |   |latency|   |   |
+|---|---|---|---|---|---|
+||8cyc|9cyc|10cyc|11cyc|12cyc|
+Optimality|542 | 515  | 490  | 466  | 443  | 
+Latency||  9 |   |   |   |   |
+|optimality with latency = 515 |
